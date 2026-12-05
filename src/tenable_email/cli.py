@@ -672,7 +672,8 @@ def run_command(args: argparse.Namespace) -> int:
 
     if out is not None:
         written = write_records(runner, out, markdown=not json_output)
-        print(
+        # say(), not print(): in JSON mode stdout must hold the JSON document only.
+        say(
             f"case records: {len(runner.receipts())} receipt(s) written under "
             f"{_display(out / 'receipts')}"
             + (f" (+ {len(written)} markdown rendering(s))" if written else "")

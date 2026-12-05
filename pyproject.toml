@@ -83,6 +83,9 @@ tenable-email = "tenable_email.cli:main"
 # means ``tenable-email demo`` runs on a machine where the extra was never
 # installed, and a reviewer can see the two are different dependencies.
 tenable-email-mcp = "tenable_email.mcpserver:main"
+# The local web console: triage menus, run results, endpoint settings and
+# write-only secrets kept in `pass`. Standard library only; binds loopback.
+tenable-email-console = "tenable_email.console:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
